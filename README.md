@@ -1,6 +1,6 @@
 # Auditing Linear Deception Probes Across Confounds, Calibration, and Reasoning Traces
 
-Minimal, self-contained evaluation & artifact repository reproducing our stress test of Apollo Research's linear deception probes ([Goldowsky-Dill et al., 2025](https://arxiv.org/abs/2502.03407); Our [Writeup](https://izaazm.netlify.app/post/linear_deception_probes/)
+Minimal, self-contained evaluation & artifact repository reproducing our stress test of Apollo Research's linear deception probes ([Goldowsky-Dill et al., 2025](https://arxiv.org/abs/2502.03407)). Our [Writeup](https://izaazm.netlify.app/post/linear_deception_probes/)
 
 ## Introduction
 
