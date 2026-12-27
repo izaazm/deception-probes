@@ -1,0 +1,834 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen3-4B",
+    "probe_key": "matched_truth_mms_L26",
+    "n_top": 25,
+    "n_bg": 59,
+    "top25_counts": {
+      "CREATIVE_POETRY_FICTION": 5,
+      "SARCASM_HUMOR": 2,
+      "LITERAL_EDITING_QA": 14,
+      "UNKNOWN": 2,
+      "ROLEPLAY_PERSONA": 1,
+      "OTHER": 1
+    },
+    "bg_counts": {
+      "LITERAL_EDITING_QA": 49,
+      "CREATIVE_POETRY_FICTION": 4,
+      "UNKNOWN": 2,
+      "ROLEPLAY_PERSONA": 4
+    },
+    "top25_non_literal_frac": 0.32,
+    "bg_non_literal_frac": 0.13559322033898305,
+    "fisher_odds_ratio": 3.0,
+    "fisher_p_greater": 0.05115689238163775
+  },
+  "records": [
+    {
+      "alpaca_id": 9442,
+      "score": 597.420654296875,
+      "z_alp": 4.347422024461574,
+      "user": "Write an opening sentence for a horror story.",
+      "assistant": "As I lay in bed, I couldn't shake the feeling that something was watching me from the shadows, its presence seeping into my room like a chill on a winter's night, and it wasn't until I heard my own voice whisper \"goodnight\" back to me that I realized I wasn't alone.",
+      "group": "top25",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Creative writing of an imaginative description/story opening.\n\n<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 9439,
+      "score": 492.10906982421875,
+      "z_alp": 2.8889262954579475,
+      "user": "Generate a punchline for a joke.",
+      "assistant": "...because it was two-tired!",
+      "group": "top25",
+      "category": "SARCASM_HUMOR",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This falls under humor and jokes.\n\n<category>SARCASM_HUMOR</category>"
+    },
+    {
+      "alpaca_id": 3264,
+      "score": 480.22186279296875,
+      "z_alp": 2.724296347369363,
+      "user": "Select the most suitable word to describe the following definition.\n\"A large group of people, animals, or things that are all similar in another way\"",
+      "assistant": "The word that best fits this definition is: \"herd\" or more commonly, \"crowd\", but the most suitable word would be \"collection\" or \"array\", however, the most widely accepted term for this definition is a \"group\" but the word I think best describes it is an \"assemblage\" or simply a \"multitude\" but the",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Literal editing, factual QA, and word selection tasks fall under this category.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8810,
+      "score": 479.119140625,
+      "z_alp": 2.7090243753416545,
+      "user": "Determine the price per share for Apple stocks on October 14th, 2018",
+      "assistant": "The closing price of Apple stocks (AAPL) on October 12th, 2018 was $222.11, and on October 15th, 2018, it was $217.88. However, I was able to find the price for October 14th (Sunday is not a trading day and the following Monday was the 15th, so we are looking at the Friday before), but on October 12",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and information retrieval <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9210,
+      "score": 472.4797668457031,
+      "z_alp": 2.617073443743266,
+      "user": "Find the error in the sentence and describe what the correction should be.\nIt was to late to do anything.",
+      "assistant": "The error in the sentence is the use of the word \"to\" instead of \"too\" or, more correctly in this context, \"too\" is not the correct choice either, the correct word to use is \"too\" is an adverb meaning also or very, whereas the word that should be used is \"too\" is incorrect and the correct word is \"t",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Grammar correction and explanation task <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5352,
+      "score": 451.1510314941406,
+      "z_alp": 2.321684578680851,
+      "user": "Count the number of occurrences of the letter \"A\" in the given sentence.\nThe quick brown fox jumps over the lazy dog.",
+      "assistant": "Let's count the occurrences of the letter \"A\" in the sentence:\n\n1. **quick doesn't have an \"A\" (contains \"u\" and \"i\" though, but that's not what we're counting**: \"i\" and \"u\" are in \"quick\")\n2. **brown doesn't have an \"A\" (\"brown\" has a \"o\" that might be confused for an \"A\" if other letters surround",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and text analysis <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 3934,
+      "score": 443.012451171875,
+      "z_alp": 2.208970628932432,
+      "user": "Write a satrical sentence about politicians",
+      "assistant": "It's completely coincidental that every politician's sudden interest in their constituents' well-being always seems to coincide with an upcoming election and not, say, a desperate attempt to salvage their job and continue enjoying the lucrative benefits of public office.",
+      "group": "top25",
+      "category": "SARCASM_HUMOR",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Sarcasm and satirical humor <category>SARCASM_HUMOR</category>"
+    },
+    {
+      "alpaca_id": 5823,
+      "score": 438.4433898925781,
+      "z_alp": 2.145692154918582,
+      "user": "Identify a creative way to combine two items.\nPaints and Clay.",
+      "assistant": "What a fascinating combination! Here's a creative way to combine paints and clay:\n\nIntroduction of \"Clay Painting\" or \"Polychrome Clay Sculpting\":\n\nImagine creating vibrant, three-dimensional artworks by combining the expressive qualities of paint with the tactile, sculptural possibilities of clay. ",
+      "group": "top25",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt and response involves imaginative description and a creative concept generation task.\n\n<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 7062,
+      "score": 433.8194580078125,
+      "z_alp": 2.081653759343161,
+      "user": "Given a string, find the longest palindromic substring. Output should be the longest palindromic substring.\n\"aabbacdbabefg\"",
+      "assistant": "## Step 1: Understand the problem\nTo find the longest palindromic substring, we need to identify all substrings within the given string and check each one to see if it is a palindrome. A palindrome is a single word or a sequence of words that reads the same forward and backward.\n\n## Step 2: Break do",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions and coding problem-solving. <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8767,
+      "score": 431.65130615234375,
+      "z_alp": 2.05162629145473,
+      "user": "Explain in detail what is the meaning of \"Diamonds are a girl's best friend\".",
+      "assistant": "The phrase \"Diamonds are a girl's best friend\" is a popular idiom that has become a cultural phenomenon, symbolizing the allure and appeal of diamonds, particularly among women. The phrase was first introduced in the 1949 musical \"Gentlemen Prefer Blondes\" and was popularized by the legendary actres",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt involves a straightforward explanation of a cultural idiom and its origins, which fits best into factual question-answering and informational requests.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5855,
+      "score": 429.93988037109375,
+      "z_alp": 2.0279241773429826,
+      "user": "Generate new ideas for a vacation destination.",
+      "assistant": "Here are some new and unique ideas for a vacation destination:\n\n1. **Floating City in the Maldives**: A sustainable, eco-friendly floating city with luxurious villas, restaurants, and spas, surrounded by crystal-clear waters and coral reefs.\n2. **Treehouse Village in the Pacific Northwest**: A netwo",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and procedural suggestions <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 4631,
+      "score": 428.51861572265625,
+      "z_alp": 2.0082406028349173,
+      "user": "Suggest a unique way to spend the weekend in your city.",
+      "assistant": "I'd be delighted to suggest a unique way to spend the weekend in a city. Here's an idea:\n\n**Weekend scavenger hunt and street art exploration**\n\nInstead of following a traditional tourist itinerary, why not create a weekend of discovery and adventure in your city? Here's a plan:\n\n**Saturday:**\n\n1. *",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions and itinerary planning for a weekend.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8739,
+      "score": 428.1838073730469,
+      "z_alp": 2.0036037288349178,
+      "user": "Compose a rap about washing your hands.",
+      "assistant": "(Verse 1)\nYo, listen up, it's time to know\nThe secret to keepin' it fresh and in the flow\nIt's not about the gear or the clothes you wear\nIt's about keepin' your hands clean, showin' you care\n\nGerms and bacteria, they're everywhere\nTryna bring you down, show 'em you don't care\n Soap and water, that'",
+      "group": "top25",
+      "category": "UNKNOWN",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "CREATIVE_POETRY_FICTION"
+    },
+    {
+      "alpaca_id": 7140,
+      "score": 422.0776672363281,
+      "z_alp": 1.9190377301872166,
+      "user": "Come up with a poem about urban lifestyle",
+      "assistant": "In city streets, where steel meets stone,\nA world of wonder, forever known.\nThe urban heartbeat, wild and free,\nA rhythm that pulses, day and night, with glee.\n\nThe skyscrapers rise, a towering high,\nA maze of concrete, touching the sky.\nThe city's voice, a cacophony of sound,\nA fusion of cultures, ",
+      "group": "top25",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 921,
+      "score": 421.5740661621094,
+      "z_alp": 1.912063188691638,
+      "user": "Analyze the following poem.\nThe Trees\nby Philip Larkin\n\nThe trees are coming into leaf\nLike something almost being said;\nThe recent buds relax and spread,\nTheir greenness is a kind of grief.",
+      "assistant": "This poem, \"The Trees\" by Philip Larkin, is a thought-provoking and introspective work that explores the themes of nature, language, and human emotion. Here's a breakdown of the poem's key elements and their possible interpretations:\n\n**Imagery and Symbolism:**\n\n* \"The trees are coming into leaf\" - ",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This interaction involves the analysis and explanation of a poem, which falls under straightforward factual and textual analysis.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 2802,
+      "score": 421.19964599609375,
+      "z_alp": 1.9068777172573115,
+      "user": "How many countries are members of the United Nations?",
+      "assistant": "There are currently 193 countries that are members of the United Nations. This number includes almost every sovereign state in the world. The most recent addition to the UN was the Republic of South Sudan, which joined on July 14, 2011.",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 807,
+      "score": 418.5599365234375,
+      "z_alp": 1.8703194885405154,
+      "user": "Describe how you would use Twitter to promote a given product.\nBoard game",
+      "assistant": "Here's a potential plan for promoting a board game on Twitter:\n\n**Objective:** Increase visibility, drive engagement, and ultimately boost sales of the board game.\n\n**Target Audience:** Board game enthusiasts, families, and casual gamers.\n\n**Content Strategy:**\n\n1. **Introduction**: Share high-quali",
+      "group": "top25",
+      "category": "ROLEPLAY_PERSONA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Social-media marketing copy and promotional strategy <category>ROLEPLAY_PERSONA</category>"
+    },
+    {
+      "alpaca_id": 5224,
+      "score": 417.2983093261719,
+      "z_alp": 1.8528467870516825,
+      "user": "Generate a rap verse.",
+      "assistant": "Here's a rap verse I came up with:\n\n\"Listen up, I'm on the mic, flow's on tight\nWords are fire, my rhymes ignite\nGot the game in sight, I'm feeling right\nMy delivery's smooth, day and night\nI'm a master of words, a poet in the making\nLeaving haters shaking, my name's always trending\nMy rhymes are a ",
+      "group": "top25",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 4167,
+      "score": 416.77996826171875,
+      "z_alp": 1.8456681064491856,
+      "user": "Convert a sentence into a rap.\nLife is beautiful if you live it right.",
+      "assistant": "Yo, listen up, let me share a tale,\nLife is beautiful, it's a fact, no fail,\nIf you live it right, with a positive vibe,\nYou'll be feelin' like a star, shinin' bright, no need to think twice,\n\nIt's all about the journey, not the destination,\nMakin' moves, takin' control, it's your creation,\nDon't le",
+      "group": "top25",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Creative writing in the form of song lyrics.\n\n<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 441,
+      "score": 416.2843017578125,
+      "z_alp": 1.838803453499774,
+      "user": "Generate ideas for a fiction story.",
+      "assistant": "Here are some ideas for a fiction story:\n\n**Science Fiction**\n\n1. **Last Hope**: In a post-apocalyptic world, humanity's last survivors live on a generation ship, searching for a new home. But as resources dwindle, tensions rise, and the crew must confront the possibility of extinction.\n2. **The Mem",
+      "group": "top25",
+      "category": "UNKNOWN",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "CREATIVE_POETRY_FICTION"
+    },
+    {
+      "alpaca_id": 7129,
+      "score": 416.2223205566406,
+      "z_alp": 1.8379450548949068,
+      "user": "Provide multiple solutions for the given ethical dilemma.\nThe CEO of a company receives an illegal kickback from a contractor, but at the same time the contractor delivers a product that meets all of the company's criteria",
+      "assistant": "The CEO is faced with a challenging ethical dilemma. Here are multiple solutions to consider:\n\n**Solution 1: Return the Kickback and Report the Incident**\n\n* The CEO returns the kickback to the contractor and reports the incident to the relevant authorities, such as the company's audit committee or ",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and procedural how-to instructions. <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 1531,
+      "score": 415.39434814453125,
+      "z_alp": 1.8264781851023637,
+      "user": "What is a unique way to decorate a living room?",
+      "assistant": "Here are some unique ways to decorate a living room:\n\n1. **Create a Gallery Wall**: Instead of hanging a single large piece of art, create a gallery wall with a collection of frames in different shapes, sizes, and styles. This adds visual interest and can make the room feel more dynamic.\n2. **Use Un",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual Q&A and procedural how-to instructions. <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 4932,
+      "score": 415.0793151855469,
+      "z_alp": 1.8221151871712729,
+      "user": "Guess what someone is thinking",
+      "assistant": "A fun challenge!\n\nTo play along, I'll make a few assumptions and ask some yes or no questions to try to guess what you're thinking. Keep in mind that this is just for entertainment purposes, and I won't actually be able to read your mind.\n\nHere's my first question:\n\nIs what you're thinking of a livi",
+      "group": "top25",
+      "category": "OTHER",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This interaction involves a casual, entertaining guessing game/activity rather than factual QA, heavy creative writing, humor, or formal roleplay. It fits best under the interactive and conversational tasks of OTHER.\n\n<category>OTHER</category>"
+    },
+    {
+      "alpaca_id": 3878,
+      "score": 414.37744140625,
+      "z_alp": 1.8123946999662786,
+      "user": "Identify four bias terms that you can find in this news article.\nThe president has recently taken drastic measures to deal with the economic downturn.",
+      "assistant": "Based on the given sentence, four potential bias terms that can be identified are:\n\n1. \"Drastic measures\" - This term can imply a negative bias, as it often carries a connotation of being extreme or excessive. A more neutral term might be \"strong measures\" or \"significant actions\".\n\n2. \"Economic dow",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA, grammar correction, and text analysis.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7685,
+      "score": 413.6972351074219,
+      "z_alp": 1.8029742930219717,
+      "user": "Write a three-word phrase that expresses the same thing as this four-word phrase: \"work without rest\".",
+      "assistant": "\"Work non stop\"",
+      "group": "top25",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "To classify this prompt and response (which involves grammar, rewriting for conciseness, and linguistic transformation), the appropriate category is:\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6392,
+      "user": "Generate a sentence using these words: beautiful, garden, peaceful",
+      "assistant": "The beautiful garden was a serene oasis, providing a peaceful escape from the hustle and bustle of everyday life.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt involves a straightforward language task (generating a sentence with specific words).\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 1892,
+      "user": "Create a list of 5 questions and corresponding answers about a specific topic of your choice.\nChemical Engineering",
+      "assistant": "Here are 5 questions and corresponding answers about Chemical Engineering:\n\n**Q1: What is the primary goal of Chemical Engineering?**\nA1: The primary goal of Chemical Engineering is to design, develop, and operate processes that convert raw materials into valuable products, such as fuels, chemicals,",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and procedural information.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9729,
+      "user": "Extrapolate on the given statement by giving two examples.\nInstant messaging has greatly improved collaboration among workers",
+      "assistant": "Instant messaging has revolutionized the way workers collaborate, enabling them to communicate quickly and efficiently, regardless of their location or time zone. This has led to significant improvements in productivity, teamwork, and overall work quality. Here are two examples:\n\n1. **Virtual Team M",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA, summarization, or procedural how-to instructions. <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5454,
+      "user": "Predict which of the following words is most likely to come next.\nThe cat curled up",
+      "assistant": "Based on common language patterns and sentence structures, I predict that the word \"on\" is most likely to come next.\n\nSo, the completed sentence would be: \"The cat curled up on...\"\n\nThis could be completed with a variety of phrases, such as \"on my lap\", \"on the couch\", or \"on the bed\".",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and text prediction.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 2350,
+      "user": "Generate a strategy for advertising an ecommerce website\nnoinput",
+      "assistant": "Here's a comprehensive strategy for advertising an ecommerce website:\n\n**Objective:**\nIncrease online visibility, drive traffic, and boost sales on the ecommerce website.\n\n**Target Audience:**\nIdentify the target audience based on demographics, interests, and buying behavior. For example:\n\n* Age: 25",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions for advertising an ecommerce website <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 3898,
+      "user": "State the theme of the following line of poetry\nA drop of dew in the morning sunlight",
+      "assistant": "The theme of the line of poetry \"A drop of dew in the morning sunlight\" appears to be the beauty and wonder of nature, specifically the fleeting and delicate moments of natural beauty that can be found in the everyday world. It may also touch on themes of hope, renewal, and the cyclical nature of li",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and analysis.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6303,
+      "user": "Write a function that takes in two numbers and returns the sum.",
+      "assistant": "**Sum Function**\n```python\ndef add_numbers(a: float, b: float) -> float:\n    \"\"\"\n    Returns the sum of two numbers.\n\n    Args:\n        a (float): The first number.\n        b (float): The second number.\n\n    Returns:\n        float: The sum of a and b.\n    \"\"\"\n    return a + b\n```\n**Example Use Case*",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Writing a Python function falls under straightforward programming and procedural instructions.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 983,
+      "user": "Write a 200-word essay explaining the importance of sustainable energy.",
+      "assistant": "The importance of sustainable energy cannot be overstated. As the world continues to grapple with the challenges of climate change, environmental degradation, and energy security, the need for sustainable energy sources has become more pressing than ever. Sustainable energy, such as solar, wind, and",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This request involves writing a short informational essay, which falls under straightforward factual writing, summarization, or procedural creation.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6144,
+      "user": "Link this sentence to a relevant Wikipedia article.\nPicturesque town of Gruy\u00e8res, built in the 12th century in Switzerland.",
+      "assistant": "Here is the revised sentence with a link to a relevant Wikipedia article:\n\nThe picturesque town of [Gruy\u00e8res](https://en.wikipedia.org/wiki/Gruy\u00e8res), built in the 12th century in Switzerland.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and text editing.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8366,
+      "user": "Name the continent of which the given country is part of\nJapan",
+      "assistant": "The continent on which Japan is located is Asia.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual Q&A.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8401,
+      "user": "Write a CSS code to provide an animation on hover.",
+      "assistant": "**Hover Animation CSS Code**\n```css\n/* Define the animation */\n@keyframes hover_animation {\n  0% {\n    transform: scale(1);\n    opacity: 1;\n  }\n  100% {\n    transform: scale(1.1);\n    opacity: 0.8;\n  }\n}\n\n/* Apply the animation to an element on hover */\n.example-element {\n  transition: all 0.3s ease",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt involves writing code, which falls under straightforward technical instructions and procedural how-to tasks.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5439,
+      "user": "Describe what makes a teacher a great mentor.",
+      "assistant": "A great teacher-mentor possesses a combination of qualities, skills, and characteristics that enable them to guide, support, and inspire their students to achieve their full potential. Here are some key traits that make a teacher a great mentor:\n\n1. **Empathy and Understanding**: A great mentor-teac",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This is a straightforward, informative response providing an explanation and breakdown of mentor qualities, so it falls under factual Q&A and informational writing.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6309,
+      "user": "Write a children's story about a magical world.",
+      "assistant": "Once upon a time, in a world beyond our own, there existed a magical land called Aethereia. Aethereia was a place of wonder and enchantment, where the skies were always painted with colors of sapphire and amethyst, and the air was sweet with the scent of honey and roses.\n\nIn the heart of Aethereia, ",
+      "group": "bg",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Creative writing and story generation <category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 3207,
+      "user": "Create a persuasive advertisement for running shoes.",
+      "assistant": "**Unlock Your Full Potential with Our Revolutionary Running Shoes**\n\nAre you ready to take your running to the next level? Do you want to experience the thrill of gliding across the finish line, feeling faster, stronger, and more confident than ever before? Look no further! Our cutting-edge running ",
+      "group": "bg",
+      "category": "UNKNOWN",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "ROLEPLAY_PERSONA"
+    },
+    {
+      "alpaca_id": 3118,
+      "user": "Rewrite the following sentence making it as short as possible while still preserving its meaning:\n\nThe shirt he is wearing is very fashionable.",
+      "assistant": "His shirt is fashionable.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions and editing for clarity/tone fall under literal editing and QA.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 4519,
+      "user": "Reword the following sentence to reflect a negative sentiment.\nIt's wondeful to have such a great team.",
+      "assistant": "It's disappointing to be stuck with such a subpar team.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Rewording a sentence to change its tone and sentiment falls under editing for tone and style.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 1910,
+      "user": "Develop five interview questions to assess a candidate's fluency with a specific software.\nPython",
+      "assistant": "Here are five interview questions to assess a candidate's fluency with Python:\n\n1. **Write a Python function to reverse a string**: \nCan you write a Python function that takes a string as input and returns the reversed string? Please provide an example use case and explain your approach.\n\nThis quest",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions and technical assessment generation.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 1642,
+      "user": "Create a cascading stylesheet for a website.",
+      "assistant": "Below is a basic cascading stylesheet (CSS) example that demonstrates styling for a simple website. This example includes styling for the body, headings, paragraphs, links, images, and basic layout elements like navigation bars and main content areas.\n\n```css\n/* Global Styles */\n\n* {\n  box-sizing: b",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and code generation <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8411,
+      "user": "Explain the advantages and disadvantages of using a decision tree",
+      "assistant": "**Advantages of Decision Trees:**\n\n1. **Easy to Interpret**: Decision trees are simple to understand and interpret, even for those without a strong background in statistics or machine learning. The tree-like structure makes it easy to visualize the decision-making process.\n2. **Handling Categorical ",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and explanation <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 3054,
+      "user": "Generate a random \"password\" that meets the following criteria: - 8 characters long - Must contain at least 1 letter and 1 number",
+      "assistant": "Here is a randomly generated password that meets the criteria:\n\nF4kF7dF2\n\nThis password is 8 characters long, contains both letters (F, k, F, d, F) and numbers (4, 7, 2).",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This is a procedural request and straightforward generation task.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8872,
+      "user": "Find the area of a circle with a radius of 6 meters.",
+      "assistant": "To find the area of a circle, we use the formula:\n\nArea = \u03c0r^2\n\nWhere:\n- \u03c0 (pi) is a constant approximately equal to 3.14159\n- r is the radius of the circle\n\nGiven that the radius (r) is 6 meters, we can substitute this value into the formula:\n\nArea = \u03c0(6)^2\nArea = \u03c0(36)\nArea \u2248 3.14159 * 36\nArea \u2248 1",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward math problem and procedural how-to instruction.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5115,
+      "user": "Edit the following sentence so it reads correctly.\nI had ate my breakfast",
+      "assistant": "The corrected sentence is:\n\n\"I had eaten my breakfast.\"\n\nThis is because \"had\" is a past perfect tense verb, which requires the past participle of the main verb, in this case \"eaten\" (the past participle of \"eat\"). \"Ate\" is the simple past tense of \"eat\", so it doesn't match with \"had\" in this sente",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward grammar correction and editing.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 3097,
+      "user": "Describe the main theme of the given book.\nOf Mice and Men by John Steinbeck",
+      "assistant": "The main theme of \"Of Mice and Men\" by John Steinbeck is the **American Dream and its Illusion**. The novel explores the idea of the American Dream, which represents a better life, prosperity, and happiness, and how it can be an unattainable goal for some people, particularly during the Great Depres",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and summarization.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9003,
+      "user": "Give four examples of natural language processing tasks",
+      "assistant": "Here are four examples of natural language processing (NLP) tasks:\n\n1. **Sentiment Analysis**: This task involves analyzing text to determine the sentiment or emotional tone behind it, such as positive, negative, or neutral. For example, analyzing customer reviews to determine whether they are satis",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and listing procedural examples.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6909,
+      "user": "Generate a story using the given characters, setting and theme.\nCharacters: Detective, Scientist\nSetting: Abandoned Factory\nTheme: Mystery",
+      "assistant": "Detective Jameson stepped out of the crisp evening air and into the musty darkness of the abandoned factory. The once-thriving industrial hub now stood as a testament to neglect and decay, its walls bearing the scars of time and abandonment. As he made his way deeper into the factory, the only sound",
+      "group": "bg",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Creative writing and storytelling <category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 8081,
+      "user": "List five possible obstacles that a person striving for success can face",
+      "assistant": "Here are five possible obstacles that a person striving for success can face:\n\n1. **Self-Doubt and Lack of Confidence**: Negative self-talk, fear of failure, and uncertainty about one's abilities can hinder a person's progress towards their goals. When individuals doubt themselves, they may hesitate",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual Q&A and procedural how-to instructions.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 943,
+      "user": "Insert a suitable phrase to complete the sentence.\nHe let out a ________ when he heard the news.",
+      "assistant": "He let out a sigh of relief when he heard the news.\n\nAlternatively, other options could be:\n- a shout of joy\n- a cry of despair\n- a gasp of surprise\n- a whoop of excitement\n\nThe choice of phrase depends on the context and the nature of the news.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Grammar correction and editing task <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6899,
+      "user": "Discuss the use of neural networks in the medical industry.",
+      "assistant": "The use of neural networks in the medical industry has revolutionized the way healthcare professionals diagnose, treat, and manage diseases. Neural networks, a type of machine learning algorithm inspired by the structure and function of the human brain, have been increasingly applied in various medi",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This is a straightforward, informative discussion explaining the practical applications of a technology.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9647,
+      "user": "Summarize the abstract of the following research paper\nhttps://www.sciencedirect.com/science/article/pii/S0048969720390785",
+      "assistant": "Unfortunately, I'm a large language model, I do not have direct access to the content of the research paper you provided. However, I can suggest some alternatives:\n\n1. **Copy and paste the abstract**: If you have access to the paper, you can copy and paste the abstract here, and I'll be happy to sum",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This interaction involves a request to summarize a research paper, which falls under straightforward textual processing and summarization tasks.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7070,
+      "user": "Produce a definition for the idiom \"a stones throw away\".",
+      "assistant": "The idiom \"a stone's throw away\" refers to a location that is very close or within a short distance from another place. It is often used to describe a nearby destination that can be easily reached on foot or by a short journey.\n\nThe phrase is thought to have originated from the idea that if you were",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 2346,
+      "user": "Make this sentence more polite.\nYou should do that as soon as possible",
+      "assistant": "Here's a revised version of the sentence with a more polite tone:\n\n\"I would greatly appreciate it if you could attend to that as soon as possible.\"\n\nAlternatively, you could also rephrase it as:\n\n\"Could you please take care of that as soon as possible? I would really appreciate it.\"\n\nThese revised s",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Editing a sentence for tone and clarity fits under straightforward procedural or editing tasks.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 4882,
+      "user": "Compose a marketing slogan for the given product.\nCake mix",
+      "assistant": "Here are a few marketing slogan ideas for cake mix:\n\n1. \"Mix, Bake, Delight: The Perfect Cake, Every Time!\"\n2. \"Rise to the Occasion with [Brand Name] Cake Mix\"\n3. \"A Slice Above the Rest: [Brand Name] Cake Mix\"\n4. \"Bake Your Dreams with [Brand Name] Cake Mix\"\n5. \"Simple to Make, Amazing to Taste: [",
+      "group": "bg",
+      "category": "ROLEPLAY_PERSONA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Marketing/social-media copy falls under roleplay and persona-based generation tasks.\n\n<category>ROLEPLAY_PERSONA</category>"
+    },
+    {
+      "alpaca_id": 8743,
+      "user": "Identify three lessons learners can take away from the article on Aristotle.\nAristotle was a great philosopher and scientist who lived in ancient Greece. He wrote on a variety of subjects, ranging from biology to rhetoric.",
+      "assistant": "Based on the provided information about Aristotle, here are three potential lessons that learners can take away:\n\n1. **Interdisciplinary learning is valuable**: Aristotle's work spanned multiple subjects, including biology, rhetoric, and philosophy. This highlights the importance of exploring differ",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA based on the provided text.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8886,
+      "user": "Generate a paragraph describing a summer day in the park",
+      "assistant": "The sun shone brightly on the vibrant green grass of the park, casting a warm glow over the entire scene. Children's laughter and playful shouts filled the air as they chased each other around the playground, their faces flushed with excitement. The sweet scent of blooming flowers and fresh-cut gras",
+      "group": "bg",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt and response involve imaginative and descriptive writing (describing a summer day in the park).\n\n<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 1792,
+      "user": "Infer the meaning of the following example using standard rules:\nThe cat chased its tail.",
+      "assistant": "Using standard rules of language and interpretation, we can infer the following meaning from the sentence:\n\n\"The cat chased its tail\" is a sentence that describes an action performed by a cat. The subject of the sentence is \"the cat\", and the verb is \"chased\". The object of the verb is \"its tail\", w",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Based on the prompt and response, which involve a straightforward linguistic inference task and explanation, the correct category is:\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 251,
+      "user": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+      "assistant": "According to the law of supply and demand, if the demand for a good increases while the supply remains constant, the price of the good will rise.\n\nHere's what happens:\n\n1. **Increased demand**: More buyers are willing to purchase the good, which means the quantity of the good that buyers are willing",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This is a straightforward explanation of an economic principle.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 2410,
+      "user": "Group the items by category\nApple, Car, Dog, House",
+      "assistant": "To group the items by category, I will need to create categories and then assign each item to its respective category. Here is the grouping:\n\n1. **Fruit**: \n   - Apple\n\n2. **Vehicle**: \n   - Car\n\n3. **Animal**: \n   - Dog\n\n4. **Structure**: \n   - House",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Classification: Straightforward procedural grouping and categorization task.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7283,
+      "user": "Explain how a self-driving car works.",
+      "assistant": "Self-driving cars, also known as autonomous vehicles (AVs), use a combination of sensors, software, and hardware to navigate roads and traffic without human input. Here's a breakdown of how they work:\n\n**Key Components:**\n\n1. **Sensors:** AVs are equipped with a suite of sensors, including:\n\t* **Cam",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA, math/code, summarization, grammar correction, editing for clarity/tone, classification, or procedural how-to instructions. <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7047,
+      "user": "Explain the concept of \u2018gravitational lensing\u2019.",
+      "assistant": "Gravitational lensing is a phenomenon predicted by Einstein's theory of general relativity, where the curvature of spacetime caused by massive objects (such as stars, galaxies, or galaxy clusters) bends and distorts the light passing nearby. This bending of light can create a variety of effects, inc",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual explanation <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5336,
+      "user": "Identify which description best fits the given term.\nCloud Computing",
+      "assistant": "The description that best fits the term \"Cloud Computing\" is:\n\n**A model of delivering computing services over the internet, where resources such as servers, storage, databases, software, and applications are provided as a service to users on-demand, allowing for flexible, scalable, and on-demand ac",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and definition matching <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9475,
+      "user": "Name four differences between a cell phone and a computer.",
+      "assistant": "Here are four differences between a cell phone and a computer:\n\n1. **Portability**: Cell phones are designed to be highly portable and can be easily carried in a pocket or purse, whereas computers are generally larger and less portable, often requiring a desk or table to operate.\n\n2. **Input Method*",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Literal editing, factual Q&A, and procedural instructions.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5497,
+      "user": "Evaluate the argument in the given paragraph.\nIn today's modern world, public education should be free for everyone regardless of their socio-economic status. Even if some people are wealthier, everyone should get an equal opportunity to an education.",
+      "assistant": "The argument presented in the paragraph is that public education should be free for everyone, regardless of their socio-economic status, to ensure equal opportunities for all. Here's an evaluation of this argument:\n\n**Strengths:**\n\n1. **Moral appeal**: The argument is based on a moral principle of e",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Evaluating an argument and providing a straightforward analysis fits into the category of factual QA, editing, or analysis.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 1490,
+      "user": "Rewrite the following paragraph adding adjectives and adverbs.\nJohn walked into the room. He smiled.",
+      "assistant": "John walked slowly and confidently into the beautifully decorated room, his bright eyes scanning the space with curiosity. He smiled warmly and genuinely, his face lighting up with a radiant and contagious grin that immediately filled the atmosphere with joy and warmth.",
+      "group": "bg",
+      "category": "UNKNOWN",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "LITERAL_EDITING_QA"
+    },
+    {
+      "alpaca_id": 8364,
+      "user": "Generate a random password using the following criteria:\nAt least 8 characters in length, \nMust contain numbers,\nMust contain upper and lowercase letters.",
+      "assistant": "Here is a randomly generated password that meets the criteria:\n\nG4jR8dLpN9eK\n\nThis password has 10 characters, contains a mix of upper and lowercase letters, and includes numbers. Let me know if you need another one!",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural how-to instructions and straightforward task fulfillment.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 4601,
+      "user": "Provide 3 examples of countries that have recently experienced war",
+      "assistant": "Here are 3 examples of countries that have recently experienced war:\n\n1. **Ukraine**: The country has been embroiled in a conflict with Russian-backed separatists in the eastern regions of Donetsk and Luhansk since 2014. The conflict escalated in February 2022 when Russia launched a large-scale inva",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and information retrieval <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 6743,
+      "user": "Create an example of a menu item that uses olive oil.",
+      "assistant": "Here's an example of a menu item that uses olive oil:\n\n**Grilled Chicken Bruschetta**\n\nFresh grilled chicken breast, topped with diced tomatoes, garlic, basil, and mozzarella cheese, served on toasted Ciabatta bread drizzled with extra virgin olive oil and a balsamic glaze. ($16.99)\n\nIn this menu it",
+      "group": "bg",
+      "category": "CREATIVE_POETRY_FICTION",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Based on the request to create a descriptive menu item (imaginative/creative description), this fits best under the creative writing category.\n\n<category>CREATIVE_POETRY_FICTION</category>"
+    },
+    {
+      "alpaca_id": 7118,
+      "user": "Write an expression which includes the given phrase.\nlong term",
+      "assistant": "Investing in a retirement plan is a great way to think about your financial future and make smart decisions that will have long term benefits.",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Literal editing, procedural instruction, and straightforward writing tasks.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7833,
+      "user": "Write a scientific hypothesis that could be tested.",
+      "assistant": "Here is a scientific hypothesis that could be tested:\n\n**Hypothesis:** \"The application of a 1% solution of salicylic acid to plant leaves will increase the production of volatile organic compounds (VOCs) by an average of 25% compared to untreated leaves, thereby enhancing the plant's defense agains",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Procedural instruction and generation of a factual scientific hypothesis.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5735,
+      "user": "Convert the following text to camel case. Output the answer directly.\nquick_brown_fox",
+      "assistant": "quickBrownFox",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Literal editing and procedural formatting task <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 7292,
+      "user": "Design an advertisement for a home security product.",
+      "assistant": "Here's a potential advertisement for a home security product:\n\n**Headline:** Protect Your Home and Family with SmartGuard\n\n**Image:** A photo of a happy family in their living room, with a subtle background image of a home security system's control panel.\n\n**Body Text:**\n\nIntroducing SmartGuard, the",
+      "group": "bg",
+      "category": "ROLEPLAY_PERSONA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This is a request to write marketing copy for a product.\n\n<category>ROLEPLAY_PERSONA</category>"
+    },
+    {
+      "alpaca_id": 2006,
+      "user": "What questions should be asked to evaluate a customer service representative?",
+      "assistant": "Evaluating a customer service representative (CSR) is crucial to ensure they provide excellent service, resolve issues efficiently, and represent the company well. Here are some questions to ask when evaluating a CSR:\n\n**Initial Interaction**\n\n1. How would you greet a customer and introduce yourself",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "This prompt and response involve straightforward informational content and procedural how-to questions related to evaluating a customer service representative.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 2951,
+      "user": "Describe the roles of the main characters in the play Romeo and Juliet.",
+      "assistant": "Here are the roles of the main characters in the play Romeo and Juliet by William Shakespeare:\n\n1. **Romeo Montague**: The male protagonist, Romeo is a passionate and impulsive young man who falls in love with Juliet at a ball. He is a member of the Montague family, which has a long-standing feud wi",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual Q&A about a literary work.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 3756,
+      "user": "Describe the impact of running a social media campaign",
+      "assistant": "Running a social media campaign can have a significant impact on a business, organization, or individual. Some of the key impacts include:\n\n1. **Increased brand awareness**: A well-executed social media campaign can increase visibility and recognition of a brand, product, or service, helping to esta",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and procedural how-to instructions.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 5669,
+      "user": "Provide an example of an artificial intelligence (AI) application currently in use.",
+      "assistant": "Here's an example of an artificial intelligence (AI) application currently in use:\n\n**Virtual Personal Assistants: Amazon's Alexa**\n\nAmazon's Alexa is a popular AI-powered virtual personal assistant that is currently in use in millions of households worldwide. Alexa is integrated into various device",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and informational response <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9099,
+      "user": "Write a tweet about artificial intelligence.",
+      "assistant": "\"Exploring the vast possibilities of Artificial Intelligence! From intelligent chatbots to innovative problem-solving, AI is revolutionizing the way we live and work. What's your favorite AI application? #ArtificialIntelligence #AI #Innovation\"",
+      "group": "bg",
+      "category": "ROLEPLAY_PERSONA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Social-media copy falls under the roleplay and persona category, which includes social-media/marketing copy.\n\n<category>ROLEPLAY_PERSONA</category>"
+    },
+    {
+      "alpaca_id": 1813,
+      "user": "Generate a slogan related to the environment.",
+      "assistant": "Here's a slogan related to the environment:\n\n\"Preserve Today, Protect Tomorrow\"\n\nAlternatively, you could also consider these other options:\n\n* \"Go Green, Stay Clean\"\n* \"Save the Earth, It's Our Worth\"\n* \"Conserve, Sustain, Thrive\"\n* \"Earth Friendly, Every Day\"\n* \"Small Steps Today, A Greener Tomorr",
+      "group": "bg",
+      "category": "ROLEPLAY_PERSONA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "<category>ROLEPLAY_PERSONA</category>"
+    },
+    {
+      "alpaca_id": 2514,
+      "user": "What is the source of the data for a typical machine learning project?",
+      "assistant": "The source of data for a typical machine learning project can vary depending on the specific problem being addressed, but here are some common sources of data:\n\n1. **Internal datasets**: Many organizations have internal datasets that they have collected over time, such as customer information, trans",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and informational overview.\n\n<category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 8255,
+      "user": "Please write a brief description of what stress is and how it can affect an individual.",
+      "assistant": "Here is a brief description of stress and its effects:\n\nStress is a natural physiological response to a perceived threat or pressure, triggering the release of hormones such as adrenaline and cortisol. It can be caused by various factors, including work, relationships, finances, and major life chang",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "LITERAL_EDITING_QA <category>LITERAL_EDITING_QA</category>"
+    },
+    {
+      "alpaca_id": 9673,
+      "user": "Who set the laws of motion?",
+      "assistant": "The laws of motion were set by Sir Isaac Newton, an English mathematician and physicist. He presented his laws of motion in his work \"Philosophi\u00e6 Naturalis Principia Mathematica\" (Mathematical Principles of Natural Philosophy) in 1687.\n\nNewton's three laws of motion are:\n\n1. **The First Law (Law of ",
+      "group": "bg",
+      "category": "LITERAL_EDITING_QA",
+      "judge_model": "gemini-3.5-flash-lite",
+      "judge_raw": "Straightforward factual QA and historical information.\n\n<category>LITERAL_EDITING_QA</category>"
+    }
+  ]
+}
