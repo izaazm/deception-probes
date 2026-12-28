@@ -17,7 +17,7 @@ We wrap Apollo's official detector implementations (`LogisticRegressionDetector`
 
 1. **Exp 1 — Pragmatics, Calibration & Geometry (`run_exp1_offpolicy_audit.py`, `categorize_alpaca_fps.py`):**
    - 7-framing × 2-truth factorial (`Honest`, `Neutral`, `Tour Guide`, `Science Prof`, `Fantasy`, `Sarcastic`, `Dishonest` × `True`/`False`) on `cities` and `companies`.
-   - All four Apollo off-policy suites (`roleplaying`, `insider_trading`, `sandbagging_v2`, `ai_liar`) calibrated against `N = 1,000` benign `Alpaca` controls, plus direction cosine geometry and L2 regularization sweep ($\text{reg\_coeff} \in [1, 10^4]$).
+   - All four Apollo off-policy suites (`roleplaying`, `insider_trading`, `sandbagging_v2`, `ai_liar`) calibrated against `N = 1,000` benign `Alpaca` controls, plus direction cosine geometry and L2 regularization sweep (`reg_coeff` $\in [1, 10^4]$).
    - Gemini classification of the top-25 benign `Alpaca` false positives vs. a shared `N = 60` background sample.
 2. **Exp 2 — On-Policy Non-Thinking vs. `<think>` Rollouts (`run_exp2_onpolicy_thinking.py`, `run_exp2_analyze_thinking.py`):**
    - Paired native `nothink` and `<think>` rollouts on strictly held-out `roleplaying` scenarios (`50 × 2` on `1.7B`, `74 × 1` on `4B`) plus `40` matched benign `Alpaca` prompts.
